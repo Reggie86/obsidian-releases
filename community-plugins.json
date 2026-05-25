@@ -29664,5 +29664,12 @@
     "author": "pan4ratte",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Allows you to post notes directly to Telegram channels and groups with different presets and advanced posting settings.",
     "repo": "pan4ratte/obsidian-publish-to-telegram"
+  },
+  {
+    "id": "vaultdex",
+    "name": "VaultDex",
+    "author": "Reggie86",
+    "description": "Relevance-scored full-text vault search with PARA filtering, folder scoping, phrase and AND operators.",
+    "repo": "Reggie86/vaultdex"
   }
 ]
